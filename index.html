@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnitSoft | 상상을 현실로 만드는 소프트웨어 파트너</title>
+    
+    <!-- SEO 및 메타 태그 설정 -->
+    <meta name="description" content="OnitSoft(오닛소프트)는 고품질 웹, 앱, 클라우드 시스템 통합(SI) 및 AI 기반 비즈니스 솔루션을 제공하는 개발 전문 파트너입니다.">
+    <meta name="keywords" content="OnitSoft, 오닛소프트, 웹 개발, 앱 개발, 소프트웨어 외주, SI 개발, AI 솔루션, 스타트업 개발">
+    <meta name="author" content="OnitSoft">
+    
+    <!-- Open Graph (SNS 공유용 메타 태그) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="OnitSoft | 프리미엄 소프트웨어 개발 파트너">
+    <meta property="og:description" content="웹/앱 서비스 구축부터 기업용 솔루션까지, OnitSoft와 함께 혁신을 시작하세요.">
+    <meta property="og:url" content="https://onitsoft.vercel.app">
+    <meta property="og:image" content="portfolio_preview.png">
+    
+    <!-- 구글 폰트 불러오기 (Outfit: 영문용 모던 서체, Noto Sans KR: 국문용 서체) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 아이콘 라이브러리 (서비스 및 기술 스택 아이콘용) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 프로젝트 스타일시트 연결 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme"> <!-- 기본 테마는 다크 모드로 설정하여 트렌디하고 세련된 느낌을 제공합니다. -->
+
+    <!-- 헤더 영역: 네비게이션과 테마 변경 스위치가 위치합니다. -->
+    <header id="navbar">
+        <div class="nav-container">
+            <!-- 로고 -->
+            <a href="#" class="logo">
+                <span class="logo-accent">Onit</span>Soft
+            </a>
+            
+            <!-- 데스크톱 메뉴 -->
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link">홈</a>
+                <a href="#services" class="nav-link">서비스</a>
+                <a href="#tech-stack" class="nav-link">기술 스택</a>
+                <a href="#portfolio" class="nav-link">포트폴리오</a>
+                <a href="#contact" class="nav-link nav-btn">문의하기</a>
+            </nav>
+            
+            <!-- 컨트롤 영역 (테마 토글 버튼 포함) -->
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="테마 전환 버튼">
+                    <i class="fas fa-sun icon-sun"></i>
+                    <i class="fas fa-moon icon-moon"></i>
+                </button>
+                <!-- 모바일 메뉴 토글 버튼 -->
+                <button id="mobile-menu-btn" aria-label="모바일 메뉴 열기">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- 모바일 사이드 메뉴 -->
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#hero" class="mobile-link">홈</a>
+            <a href="#services" class="mobile-link">서비스</a>
+            <a href="#tech-stack" class="mobile-link">기술 스택</a>
+            <a href="#portfolio" class="mobile-link">포트폴리오</a>
+            <a href="#contact" class="mobile-link mobile-btn">문의하기</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. 히어로 섹션: 첫인상을 결정하는 강렬한 슬로건과 그래디언트 배경 -->
+        <section id="hero" class="hero-section scroll-reveal">
+            <div class="hero-background-glow"></div>
+            <div class="container hero-container">
+                <h1 class="hero-title">
+                    상상을 현실로 만드는<br>
+                    <span class="gradient-text">소프트웨어 파트너</span>
+                </h1>
+                <p class="hero-description">
+                    OnitSoft는 기획부터 디자인, 개발 및 배포까지 완벽한 풀스택 서비스를 제공합니다.<br>
+                    트렌디한 기술과 철저한 보안을 바탕으로 귀사의 비즈니스 성장을 가속화합니다.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">프로젝트 문의하기 <i class="fas fa-arrow-right"></i></a>
+                    <a href="#portfolio" class="btn btn-secondary">포트폴리오 보기</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 서비스 섹션: 제공하는 개발 분야 카드 레이아웃 -->
+        <section id="services" class="services-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">SERVICES</span>
+                    <h2 class="section-title">전문적인 개발 솔루션</h2>
+                    <p class="section-subtitle">고객의 요구를 다각도로 분석하여 최적의 기술 솔루션을 제공합니다.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- 서비스 카드 1: 웹 개발 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>반응형 웹 서비스</h3>
+                        <p>최신 React/Next.js 기반의 고성능 웹사이트 및 웹 어플리케이션을 구축합니다. 완벽한 반응형 레이아웃과 SEO 최적화가 보장됩니다.</p>
+                    </div>
+                    
+                    <!-- 서비스 카드 2: 모바일 앱 개발 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>네이티브/하이브리드 앱</h3>
+                        <p>Flutter를 활용한 iOS & Android 크로스 플랫폼 앱부터 고성능 네이티브 앱까지 빠른 속도와 세련된 UI를 자랑합니다.</p>
+                    </div>
+                    
+                    <!-- 서비스 카드 3: 맞춤형 솔루션(SI) -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>기업용 SI 및 API 설계</h3>
+                        <p>확장 가능하고 안전한 백엔드 아키텍처 및 클라우드 시스템을 설계하여 기업의 운영 효율성을 극대화합니다.</p>
+                    </div>
+                    
+                    <!-- 서비스 카드 4: AI & 신기술 융합 -->
+                    <div class="service-card">
+                        <div class="service-icon-wrapper">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>AI / 데이터 플랫폼</h3>
+                        <p>거대 언어 모델(LLM) 연동, 머신러닝 기반 데이터 분석, 자동화 시스템 등 미래 기술을 비즈니스에 밀접하게 결합합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 기술 스택 섹션: 역량을 나타내는 배지/칩 형태의 표현 -->
+        <section id="tech-stack" class="tech-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">TECH STACK</span>
+                    <h2 class="section-title">OnitSoft의 검증된 기술</h2>
+                    <p class="section-subtitle">현대적이고 지속 가능한 오픈 소스 생태계 기술들을 적극 활용합니다.</p>
+                </div>
+                
+                <div class="tech-categories">
+                    <!-- 프론트엔드 -->
+                    <div class="tech-category-card">
+                        <h4>Frontend</h4>
+                        <div class="tech-chips">
+                            <span class="tech-chip"><i class="fab fa-react"></i> React.js</span>
+                            <span class="tech-chip"><i class="fab fa-js-square"></i> Next.js</span>
+                            <span class="tech-chip"><i class="fab fa-js"></i> TypeScript</span>
+                            <span class="tech-chip"><i class="fab fa-css3-alt"></i> CSS Variables</span>
+                            <span class="tech-chip"><i class="fab fa-html5"></i> HTML5 Semantic</span>
+                        </div>
+                    </div>
+                    
+                    <!-- 백엔드 & DB -->
+                    <div class="tech-category-card">
+                        <h4>Backend & DB</h4>
+                        <div class="tech-chips">
+                            <span class="tech-chip"><i class="fab fa-node-js"></i> Node.js (NestJS)</span>
+                            <span class="tech-chip"><i class="fas fa-leaf"></i> MongoDB</span>
+                            <span class="tech-chip"><i class="fas fa-database"></i> PostgreSQL / Supabase</span>
+                            <span class="tech-chip"><i class="fab fa-python"></i> Python (FastAPI)</span>
+                        </div>
+                    </div>
+                    
+                    <!-- 모바일 & 인프라 -->
+                    <div class="tech-category-card">
+                        <h4>Mobile & Cloud</h4>
+                        <div class="tech-chips">
+                            <span class="tech-chip"><i class="fas fa-mobile"></i> Flutter (Dart)</span>
+                            <span class="tech-chip"><i class="fab fa-aws"></i> AWS Cloud</span>
+                            <span class="tech-chip"><i class="fab fa-docker"></i> Docker / K8s</span>
+                            <span class="tech-chip"><i class="fas fa-infinity"></i> CI/CD Pipeline</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 포트폴리오 섹션: 주요 가상 프로젝트 전시 -->
+        <section id="portfolio" class="portfolio-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">PORTFOLIO</span>
+                    <h2 class="section-title">성공적인 혁신 사례</h2>
+                    <p class="section-subtitle">OnitSoft가 설계하고 완성한 고성능 어플리케이션 및 플랫폼 프로젝트입니다.</p>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <!-- 프로젝트 1 -->
+                    <div class="portfolio-card">
+                        <div class="portfolio-image-wrapper">
+                            <img src="portfolio_smart_factory.png" alt="스마트 팩토리 IoT 모니터링 시스템" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">SI / IoT Platform</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>스마트 팩토리 IoT 모니터링</h3>
+                            <p>실시간 센서 데이터를 가속 분석하여 공장 가동률을 예측하는 웹 모니터링 대시보드 시스템입니다.</p>
+                            <div class="portfolio-tags">
+                                <span>React</span>
+                                <span>FastAPI</span>
+                                <span>PostgreSQL</span>
+                                <span>WebSockets</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 프로젝트 2 -->
+                    <div class="portfolio-card">
+                        <div class="portfolio-image-wrapper">
+                            <img src="portfolio_ecommerce.png" alt="크로스플랫폼 이커머스 앱" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Mobile App</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>글로벌 이커머스 쇼핑 플랫폼</h3>
+                            <p>직관적인 UI와 빠른 결제 시스템을 통합하여 매출 증대에 기여한 다국어 지원 크로스플랫폼 모바일 앱입니다.</p>
+                            <div class="portfolio-tags">
+                                <span>Flutter</span>
+                                <span>NestJS</span>
+                                <span>AWS Lambda</span>
+                                <span>Payment API</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 프로젝트 3 -->
+                    <div class="portfolio-card">
+                        <div class="portfolio-image-wrapper">
+                            <img src="portfolio_edu_ai.png" alt="AI 맞춤형 교육 매칭 플랫폼" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">AI / EdTech</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>AI 맞춤형 학습 매칭 플랫폼</h3>
+                            <p>학습 성향 및 취약 항목을 자동 분류하여 개인 맞춤형 교육 커리큘럼을 실시간 추천하는 에듀테크 플랫폼입니다.</p>
+                            <div class="portfolio-tags">
+                                <span>Next.js</span>
+                                <span>Python LLM</span>
+                                <span>Supabase</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 문의하기 섹션: 사용자 피드백 폼 및 전송 시뮬레이션 -->
+        <section id="contact" class="contact-section section-padding scroll-reveal">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <span class="section-tag">CONTACT US</span>
+                    <h2 class="section-title">함께 새로운 프로젝트를 시작해 보세요</h2>
+                    <p class="contact-lead-text">아이디어가 있으신가요? 기술적인 고민이 해결되지 않나요? OnitSoft의 전문 기술팀이 친절하게 상담해 드립니다.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">이메일 문의</span>
+                                <span class="contact-value">contact@onitsoft.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <span class="contact-label">대표 전화</span>
+                                <span class="contact-value">02-1234-5678</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <span class="contact-label">오피스 위치</span>
+                                <span class="contact-value">서울특별시 강남구 테헤란로 혁신타워 8층</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 문의 등록 폼 (보안 강화 처리 및 동적 유효성 검사 적용 예정) -->
+                <div class="contact-form-wrapper">
+                    <form id="project-contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="user-name">성함 / 담당자명 <span class="required">*</span></label>
+                            <input type="text" id="user-name" name="name" required placeholder="성함을 입력해주세요">
+                            <span class="error-msg" id="name-error">이름은 필수 입력 항목입니다.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="user-email">이메일 주소 <span class="required">*</span></label>
+                            <input type="email" id="user-email" name="email" required placeholder="example@company.com">
+                            <span class="error-msg" id="email-error">올바른 이메일 형식을 입력해주세요.</span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="project-type">프로젝트 유형</label>
+                            <select id="project-type" name="projectType">
+                                <option value="web">반응형 웹 사이트 / 웹앱</option>
+                                <option value="mobile">모바일 앱 (iOS/Android)</option>
+                                <option value="si">기업 솔루션 / SI 개발</option>
+                                <option value="ai">AI / 클라우드 통합</option>
+                                <option value="etc">기타 상담</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="project-message">상세 문의 내용 <span class="required">*</span></label>
+                            <textarea id="project-message" name="message" rows="5" required placeholder="프로젝트의 목적, 대략적인 기능 정의, 예산 및 일정에 대해 적어주시면 더 신속한 상담이 가능합니다."></textarea>
+                            <span class="error-msg" id="message-error">문의 내용을 입력해주세요.</span>
+                        </div>
+                        
+                        <!-- 보안 암호화 데모 확인을 위한 안내 문구 -->
+                        <p class="form-security-note">
+                            <i class="fas fa-shield-alt"></i> 본 양식으로 제출되는 개인정보와 전송 데이터는 보안 알고리즘을 통해 암호화 처리 후 안전하게 전송됩니다.
+                        </p>
+                        
+                        <button type="submit" class="btn btn-submit" id="submit-btn">
+                            <span class="btn-text">문의 전송하기</span>
+                            <span class="spinner"><i class="fas fa-circle-notch fa-spin"></i></span>
+                        </button>
+                    </form>
+                    
+                    <!-- 전송 완료 안내 오버레이 (성공 피드백) -->
+                    <div id="success-overlay" class="success-overlay">
+                        <div class="success-content">
+                            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+                            <h3>전송이 완료되었습니다!</h3>
+                            <p>보내주신 소중한 문의 사항이 보안 전송망을 통해 안전하게 접수되었습니다. OnitSoft 담당자가 검토 후 빠른 시일 내에 이메일로 답변드리겠습니다.</p>
+                            <button id="close-success-btn" class="btn btn-secondary">닫기</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 푸터 영역 -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo"><span class="logo-accent">Onit</span>Soft</a>
+                <p>혁신적인 기술력과 완벽한 실행력으로 비즈니스를 리드하는 개발 파트너, OnitSoft.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>바로가기</h4>
+                <a href="#hero">홈</a>
+                <a href="#services">서비스</a>
+                <a href="#tech-stack">기술 스택</a>
+                <a href="#portfolio">포트폴리오</a>
+            </div>
+            
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Github"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Blog"><i class="fas fa-blog"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 OnitSoft. All Rights Reserved. | 대표: 온잇소프트 | 사업자등록번호: 123-45-67890</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 클라이언트 상호작용 및 애니메이션을 위한 JavaScript 파일 연결 -->
+    <script src="script.js"></script>
+</body>
+</html>
